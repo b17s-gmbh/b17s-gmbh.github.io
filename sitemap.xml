@@ -73,6 +73,21 @@
   <url><loc>https://b17s.net/docs/porta/v0.6.0/raw-forwarding.html</loc><lastmod>2026-09-30</lastmod></url>
   <url><loc>https://b17s.net/docs/porta/v0.6.0/telemetry.html</loc><lastmod>2026-09-30</lastmod></url>
   <url><loc>https://b17s.net/docs/porta/v0.6.0/transformers.html</loc><lastmod>2026-09-30</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/advanced.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/api-gateway.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/authentication.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/caching.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/configuration.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/endpoints.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/graphql.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/ha-deployment.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/health-checks.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/migration-0.7.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/oidc.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/raw-forwarding.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/telemetry.html</loc><lastmod>2026-12-09</lastmod></url>
+  <url><loc>https://b17s.net/docs/porta/v0.7.0-rc.1/transformers.html</loc><lastmod>2026-12-09</lastmod></url>
   <url><loc>https://b17s.net/docs/yarp-ipfilters/v1.4.0/advanced.html</loc><lastmod>2026-07-02</lastmod></url>
   <url><loc>https://b17s.net/docs/yarp-ipfilters/v1.4.0/configuration.html</loc><lastmod>2026-07-02</lastmod></url>
   <url><loc>https://b17s.net/docs/yarp-ipfilters/v1.4.0/global-policy.html</loc><lastmod>2026-07-02</lastmod></url>

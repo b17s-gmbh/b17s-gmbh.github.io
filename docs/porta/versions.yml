@@ -11,6 +11,8 @@
 library: b17s.Porta
 latest: v0.6.0
 versions:
+  - id: v0.7.0-rc.1
+    label: "v0.7.0-rc.1"
   - id: v0.6.0
     label: "v0.6.0 (latest)"
   - id: v0.5.0
